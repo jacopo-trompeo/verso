@@ -1,3 +1,3 @@
 # Verso
 
-Web based scanlation tool
+Web based image editing tool
